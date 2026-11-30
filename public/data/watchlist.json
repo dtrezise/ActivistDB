@@ -17,6 +17,7 @@
     "query": "Prairieland AND (Song OR Rueda OR Sanchez-Estrada) AND appeal",
     "signals": ["appeal brief", "oral argument", "opinion", "vacatur", "resentencing", "state trial"],
     "urls": [
+      "https://dockets.justia.com/docket/circuit-courts/ca5/26-10586",
       "https://dockets.justia.com/docket/circuit-courts/ca5/26-10597",
       "https://storage.courtlistener.com/recap/gov.uscourts.txnd.410488/gov.uscourts.txnd.410488.587.0.pdf"
     ]

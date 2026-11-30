@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-11-30",
+    "version": "2.0.14",
+    "type": "case-status-update",
+    "summary": "Added Benjamin Song’s sentencing transcript to the Prairieland attribution and related speech claim. It records the court’s June 23 denial of two motions challenging the verdict and Song’s own denial of Antifa membership. The ledger also distinguishes his eight convictions from two acquittals. The appeals and both assessments are unchanged.",
+    "recordsChanged": ["prairieland-2025", "ice-attacks"]
+  },
+  {
     "date": "2026-11-26",
     "version": "2.0.13",
     "type": "case-status-update",

@@ -1030,8 +1030,8 @@
     "actors": "Nine Prairieland defendants; separate lone attackers in Dallas and McAllen",
     "ideology": "Prairieland evidence showed revolutionary anarchist / autonomous Marxist beliefs; other shooters’ motives were unknown or incoherent",
     "finding": "The Prairieland ICE detention-center attack is a strong documented case: a jury convicted defendants in an organized armed attack, and DOJ presented evidence of an “Antifa cell.”",
-    "context": "The speech bundles distinct events into one campaign. The Dallas gunman left anti-ICE notes but killed detainees and had no established group tie; authorities had not determined a political motive in McAllen. One proven cell does not establish a nationwide command structure.",
-    "legalStatus": "Prairieland convictions; other investigations separate.",
+    "context": "The speech bundles distinct events into one campaign. The Dallas gunman left anti-ICE notes but killed detainees and had no established group tie; authorities had not determined a political motive in McAllen. At sentencing, Prairieland defendant Benjamin Song denied belonging to a group called Antifa or to a terrorist organization. His statement does not undo the jury’s findings, and local coordination does not establish formal membership for every defendant or a nationwide command.",
+    "legalStatus": "Prairieland federal convictions and sentences are on appeal. At Song’s June 23 sentencing, the district court denied his motions for acquittal and to set aside the judgment. The Dallas and McAllen investigations are separate.",
     "sources": [
       {
         "label": "DOJ — Prairieland convictions",
@@ -1052,6 +1052,25 @@
         "accessedAt": "2026-10-07"
       },
       {
+        "label": "U.S. District Court — Song sentencing transcript",
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/SongSentencingTranscript.pdf",
+        "title": "United States v. Song, Transcript of June 23, 2026 Sentencing, ECF No. 795, pp. 3–4 and 25",
+        "publisher": "U.S. District Court for the Northern District of Texas (copy via Washington Examiner)",
+        "sourceType": "court-record",
+        "evidenceRole": "court rulings on post-verdict motions and defendant’s attributed sentencing statement",
+        "publishedAt": "2026-08-22",
+        "accessedAt": "2026-11-30"
+      },
+      {
+        "label": "Fifth Circuit — Lead appeal docket",
+        "url": "https://dockets.justia.com/docket/circuit-courts/ca5/26-10586",
+        "title": "United States v. Sanchez Estrada, No. 26-10586",
+        "publisher": "U.S. Court of Appeals for the Fifth Circuit (via Justia)",
+        "sourceType": "court-record",
+        "evidenceRole": "pending appeal of the federal judgment",
+        "accessedAt": "2026-11-30"
+      },
+      {
         "label": "Washington Post — McAllen motive undetermined",
         "url": "https://www.washingtonpost.com/immigration/2025/07/07/texas-border-patrol-shooting-mcallen/",
         "title": "Washington Post — McAllen motive undetermined",
@@ -1061,8 +1080,8 @@
         "accessedAt": "2026-10-07"
       }
     ],
-    "reviewedAt": "2026-10-07",
-    "nextReviewAt": "2027-04-07",
+    "reviewedAt": "2026-11-30",
+    "nextReviewAt": "2027-01-19",
     "reviewer": "OpenAI Codex-assisted editorial review; independent human review pending",
     "dimensions": {
       "event": "confirmed",
