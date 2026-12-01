@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-01",
+    "version": "2.0.15",
+    "type": "case-status-update",
+    "summary": "Updated the Trump-attempts record with Ryan Routh’s federal sentence and pending appeal. The district court applied a terrorism sentencing enhancement; a proposed brief attached to the defense’s November 9 motion challenges it and the convictions. The update distinguishes that enhancement from a standalone conviction and from Cole Allen’s separate unresolved D.C. terrorism count. The assessment is unchanged.",
+    "recordsChanged": ["trump-attempts"]
+  },
+  {
     "date": "2026-11-30",
     "version": "2.0.14",
     "type": "case-status-update",

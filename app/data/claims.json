@@ -1246,8 +1246,8 @@
     "actors": "Thomas Matthew Crooks; Ryan Routh; Cole Tomas Allen, according to separate cases",
     "ideology": "Crooks’ motive unknown; Routh’s politics were inconsistent; Allen expressed anti-Trump and other political grievances",
     "finding": "Multiple attempts or alleged attempts against Trump occurred. The 2026 Allen case concerns Trump as sitting president and includes evidence of anti-Trump intent. A November 12 superseding indictment added a D.C. count of committing an act of terrorism while armed, alleging that Allen attempted to kill Trump to influence government policy and intimidate the public.",
-    "context": "The two 2024 incidents occurred while Trump was a former president and candidate. Investigators found no settled ideology for Crooks, and Routh’s record crossed party lines. The new terrorism count materially changes the statutory framing of Allen’s case, but it remains an allegation and does not establish guilt, an organizational link, or a uniform far-left classification across the three events.",
-    "legalStatus": "Crooks was killed; Routh was convicted. Allen pleaded not guilty to the original four counts and is presumed innocent. The November 12 superseding indictment adds a fifth count under the D.C. terrorism statute; as of November 13, he had not entered a plea to that new count. Jury selection is scheduled for September 7, 2027.",
+    "context": "The two 2024 incidents occurred while Trump was a former president and candidate. Investigators found no settled ideology for Crooks, and Routh’s political record crossed party lines. The district court applied a federal terrorism sentencing enhancement to Routh; that is not a separate terrorism conviction. Allen’s D.C. terrorism count remains an allegation. Neither legal development establishes a shared ideology or organizational link across the three cases.",
+    "legalStatus": "Crooks was killed. Routh was convicted on five federal counts, including attempted assassination of a major presidential candidate, and sentenced on February 4, 2026, to life plus seven years. His appeal is pending; a proposed brief submitted with a November 9 motion challenges the convictions and sentencing enhancement. Allen pleaded not guilty to the original four counts and is presumed innocent. As of November 13, he had not entered a plea to the added D.C. terrorism count. Jury selection in Allen’s case is scheduled for September 7, 2027.",
     "sources": [
       {
         "label": "DOJ — Cole Allen assassination charge",
@@ -1275,6 +1275,34 @@
         "sourceType": "reference",
         "evidenceRole": "additional context",
         "accessedAt": "2026-10-07"
+      },
+      {
+        "label": "U.S. District Court — Routh sentencing and judgment entries",
+        "url": "https://www.drdocket.com/case/united-states-v-routh-flsd-2024",
+        "title": "United States v. Routh, No. 9:24-cr-80116, ECF Nos. 396–397 and 400",
+        "publisher": "U.S. District Court for the Southern District of Florida (docket copy via Dr. Docket)",
+        "sourceType": "court-record",
+        "evidenceRole": "sentencing minute entry, judgment docket entry, and notice of appeal",
+        "accessedAt": "2026-12-01"
+      },
+      {
+        "label": "Eleventh Circuit — Routh motion and proposed appeal brief",
+        "url": "https://www.washingtonexaminer.com/wp-content/uploads/2026/11/RouthMotionToExceed.pdf",
+        "title": "United States v. Routh, No. 26-10504-C, ECF No. 17 and attached proposed brief, PDF pp. 8, 53–55, and 161–170",
+        "publisher": "Defense counsel, filed in the U.S. Court of Appeals for the Eleventh Circuit (copy via Washington Examiner)",
+        "sourceType": "court-record",
+        "evidenceRole": "filed appellate motion and proposed defense arguments; not an appellate ruling",
+        "publishedAt": "2026-11-09",
+        "accessedAt": "2026-12-01"
+      },
+      {
+        "label": "U.S. Sentencing Commission — Terrorism enhancement",
+        "url": "https://www.ussc.gov/guidelines/2025-guidelines-manual/annotated-2025-chapter-3",
+        "title": "2025 U.S. Sentencing Guidelines Manual, § 3A1.4 (Terrorism)",
+        "publisher": "U.S. Sentencing Commission",
+        "sourceType": "government",
+        "evidenceRole": "primary authority for sentencing enhancement, distinct from an offense of conviction",
+        "accessedAt": "2026-12-01"
       },
       {
         "label": "U.S. District Court — Allen superseding indictment",
@@ -1313,7 +1341,7 @@
         "accessedAt": "2026-11-18"
       }
     ],
-    "reviewedAt": "2026-11-18",
+    "reviewedAt": "2026-12-01",
     "nextReviewAt": "2026-12-18",
     "reviewer": "OpenAI Codex-assisted editorial review; independent human review pending",
     "dimensions": {

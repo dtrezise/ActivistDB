@@ -64,11 +64,12 @@
     "id": "trump-attempts",
     "priority": "high",
     "nextReviewAt": "2026-12-18",
-    "query": "\"Cole Tomas Allen\"",
-    "signals": ["arraignment", "plea", "motion", "trial", "verdict", "terrorism count"],
+    "query": "\"Cole Tomas Allen\" OR (\"Ryan Routh\" AND (appeal OR terrorism))",
+    "signals": ["arraignment", "plea", "motion", "trial", "verdict", "terrorism count", "sentencing enhancement", "appellate ruling"],
     "urls": [
       "https://www.justice.gov/usao-dc/pr/new-terrorism-charge-filed-against-alleged-shooter-white-house-correspondents",
-      "https://www.justice.gov/usao-dc/media/1472036/dl?inline="
+      "https://www.justice.gov/usao-dc/media/1472036/dl?inline=",
+      "https://dockets.justia.com/docket/circuit-courts/ca11/26-10504"
     ]
   },
   {
