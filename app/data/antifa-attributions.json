@@ -397,7 +397,7 @@
     "status": "confirmed",
     "claim": "A named European Antifa group organized cross-border assaults on perceived far-right targets.",
     "evidence": "Lina E.’s 2023 Dresden conviction became final in March 2025. In a separate case, a Munich court sentenced Hanna S. to five years in September 2025 for membership in a criminal association and aggravated assault in two of the 2023 Budapest attacks; the judgment was not final when issued. On September 30, 2026, the Budapest appeals court confirmed convictions in its own proceedings, reducing Maja T.’s sentence from eight to seven years.",
-    "attribution": "These judgments concern specific defendants and attacks. They support attribution to a discrete militant network with cross-border activity, not to a single global Antifa command. Germany’s Federal Constitutional Court separately held that the German order authorizing Maja T.’s surrender to Hungary violated EU fundamental-rights protections; it did not decide criminal guilt. A separate Dresden trial continued against six defendants after one defendant’s case was severed; that defendant died in October without a verdict. On November 25, the Paris Court of Appeal deferred its decision on Hungary’s surrender request for Zaid Altayeb until January 6, 2027, according to AFP reporting. Altayeb denies the allegations and is presumed innocent.",
+    "attribution": "These judgments concern specific defendants and attacks. They support attribution to a discrete militant network with cross-border activity, not to a single global Antifa command. Germany’s Federal Constitutional Court separately held that the German order authorizing Maja T.’s surrender to Hungary violated EU fundamental-rights protections; it did not decide criminal guilt. A separate Dresden trial continued against six defendants after one defendant’s case was severed; that defendant died in October without a verdict. In interim rulings on September 23 and October 7, 2026, the Federal Constitutional Court suspended two orders to detain Lina E. to compel her testimony: one in that trial, the other in a related investigation. She invoked her right against self-incrimination. Neither interim ruling resolves the constitutional complaints or alters her final conviction. On November 25, the Paris Court of Appeal deferred its decision on Hungary’s surrender request for Zaid Altayeb until January 6, 2027, according to AFP reporting. Altayeb denies the allegations and is presumed innocent.",
     "scope": "Specific cross-border network; defendant-specific judgments and unresolved proceedings",
     "sources": [
       {
@@ -458,6 +458,36 @@
         "accessedAt": "2026-11-26"
       },
       {
+        "label": "German Federal Constitutional Court — Interim order in the Dresden trial",
+        "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Downloads/DE/2026/09/rk20260923_2bvr168126.pdf?__blob=publicationFile&v=1",
+        "title": "Interim order of 23 September 2026, 2 BvR 1681/26",
+        "publisher": "Federal Constitutional Court (Germany)",
+        "sourceType": "court-record",
+        "evidenceRole": "temporary suspension of detention intended to compel testimony in the separate Dresden trial",
+        "publishedAt": "2026-09-23",
+        "accessedAt": "2026-12-04"
+      },
+      {
+        "label": "German Federal Constitutional Court — Interim order in a related investigation",
+        "url": "https://www.bundesverfassungsgericht.de/SharedDocs/Downloads/DE/2026/10/rk20261007_2bvr137526.pdf?__blob=publicationFile&v=1",
+        "title": "Interim order of 7 October 2026, 2 BvR 1375/26",
+        "publisher": "Federal Constitutional Court (Germany)",
+        "sourceType": "court-record",
+        "evidenceRole": "temporary suspension of a separate detention order in a related investigation; no ruling on the merits",
+        "publishedAt": "2026-10-07",
+        "accessedAt": "2026-12-04"
+      },
+      {
+        "label": "MDR — Identification and context for the interim orders",
+        "url": "https://www.mdr.de/nachrichten/sachsen/dresden/dresden-radebeul/linksextremistin-beugehaft-abgewendet,lina-e-bundesverfassungsgericht-100.html",
+        "title": "Constitutional Court stays a second detention order against Lina E.",
+        "publisher": "Mitteldeutscher Rundfunk (MDR)",
+        "sourceType": "news",
+        "evidenceRole": "identifies Lina E. in the two orders and distinguishes the trial from the investigation",
+        "publishedAt": "2026-10-31",
+        "accessedAt": "2026-12-04"
+      },
+      {
         "label": "beck-aktuell / dpa — Separate Dresden trial",
         "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsgeschehen/olg-dresden-angeklagter-lina-e-antifa-ost-prozess-suizid-2026-10-26",
         "title": "Death of a defendant whose case had been separated from the Antifa Ost trial",
@@ -478,7 +508,7 @@
         "accessedAt": "2026-11-26"
       }
     ],
-    "reviewedAt": "2026-11-26",
+    "reviewedAt": "2026-12-04",
     "nextReviewAt": "2027-01-06",
     "reviewer": "OpenAI Codex-assisted editorial review; independent human review pending",
     "dimensions": {

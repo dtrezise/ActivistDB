@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-04",
+    "version": "2.0.16",
+    "type": "case-status-update",
+    "summary": "Added two German Federal Constitutional Court orders temporarily suspending detention intended to compel Lina E.’s testimony, one in the separate Dresden trial and one in a related investigation. The orders do not resolve the constitutional complaints or alter her final conviction. The attribution assessment is unchanged.",
+    "recordsChanged": ["antifa-ost"]
+  },
+  {
     "date": "2026-12-01",
     "version": "2.0.15",
     "type": "case-status-update",
