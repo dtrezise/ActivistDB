@@ -1161,17 +1161,18 @@
     "actors": "Luigi Mangione, who pleaded guilty in federal court to stalking offenses resulting in the death of UnitedHealthcare CEO Brian Thompson",
     "ideology": "Anti-insurance and anti-corporate grievance; broader left-wing classification is contested",
     "finding": "The killing, Mangione’s responsibility under his federal guilty plea, and the apparent anti-insurance motive are established to different degrees. CSIS codes the case as left-wing political violence.",
-    "context": "Mangione pleaded guilty federally to interstate stalking and cyberstalking resulting in death, not to a terrorism offense. A New York judge had dismissed state terrorism charges because the alleged conduct did not satisfy the statutory coercive-intent element. The evidence supports ideologically colored lone-actor violence, not an organized terrorist network.",
-    "legalStatus": "Federal guilty plea entered August 14, 2026; sentencing scheduled for December 18. Manhattan prosecutors opposed dismissal of the remaining state case on October 9. On October 30, the defense filed its reply, maintaining that New York double-jeopardy law bars the remaining murder and weapons charges. The motion remains undecided, with a hearing set for December 10; state terrorism counts were dismissed.",
+    "context": "Mangione pleaded guilty federally to interstate stalking and cyberstalking resulting in death, not to a terrorism offense. The New York court dismissed the two state terrorism-related murder counts, finding the grand-jury evidence insufficient to establish the intent required by the statute. The defense’s December 5 sentencing memo presents chronic pain and frustration with the health insurance system as mitigating circumstances. That is the defense’s account, not a court finding on motive or ideology. The evidence supports ideologically colored lone-actor violence, not an organized terrorist network.",
+    "legalStatus": "Mangione pleaded guilty in federal court on August 14, 2026. On December 5, his lawyers requested 25 years in prison. The federal prosecution’s sentencing submission is due December 11, and sentencing is scheduled for December 18. Separately, Manhattan prosecutors opposed dismissal of the remaining state case on October 9, and the defense renewed its double-jeopardy argument in its October 30 reply. The motion remains pending, with a hearing set for December 10.",
     "sources": [
       {
-        "label": "AP — Terrorism charges dismissed",
-        "url": "https://apnews.com/article/8989b2a82558643f1099523e21611afc",
-        "title": "AP — Terrorism charges dismissed",
-        "publisher": "Associated Press",
-        "sourceType": "news",
-        "evidenceRole": "principal corroboration",
-        "accessedAt": "2026-10-07"
+        "label": "New York Supreme Court — State terrorism counts dismissed",
+        "url": "https://www.nycourts.gov/Reporter/3dseries/2025/2025_25213.htm",
+        "title": "People v. Mangione, 2025 NY Slip Op 25213",
+        "publisher": "New York State Law Reporting Bureau",
+        "sourceType": "court-record",
+        "evidenceRole": "court’s legal-sufficiency ruling dismissing the first two counts; distinct from the pending post-plea double-jeopardy motion",
+        "publishedAt": "2025-09-16",
+        "accessedAt": "2026-12-05"
       },
       {
         "label": "CSIS — U.S. left-wing violence dataset analysis",
@@ -1219,9 +1220,29 @@
         "evidenceRole": "defense position and current motion status",
         "publishedAt": "2026-10-30",
         "accessedAt": "2026-10-31"
+      },
+      {
+        "label": "Federal court filing — Defense sentencing memorandum",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.640793/gov.uscourts.nysd.640793.148.0.pdf",
+        "title": "Sentencing Memorandum on Behalf of Luigi Mangione, No. 1:25-cr-00176-MMG, ECF No. 148, pp. 1–3, 35–39 and 77–78",
+        "publisher": "Agnifilo Intrater LLP (filed in S.D.N.Y.; CourtListener copy)",
+        "sourceType": "court-filing",
+        "evidenceRole": "defense’s 25-year request and attributed mitigation account; not judicial findings",
+        "publishedAt": "2026-12-05",
+        "accessedAt": "2026-12-05"
+      },
+      {
+        "label": "Reuters — Defense sentencing request and schedule",
+        "url": "https://www.marketscreener.com/news/mangione-asks-us-judge-for-no-more-than-25-year-sentence-for-ceo-killing-ce7851d2d188f721",
+        "title": "Mangione asks US judge for no more than 25-year sentence for CEO killing",
+        "publisher": "Reuters (via MarketScreener)",
+        "sourceType": "news",
+        "evidenceRole": "independent corroboration of the sentencing request and the federal briefing and hearing dates",
+        "publishedAt": "2026-12-05",
+        "accessedAt": "2026-12-05"
       }
     ],
-    "reviewedAt": "2026-10-31",
+    "reviewedAt": "2026-12-05",
     "nextReviewAt": "2026-12-10",
     "reviewer": "OpenAI Codex-assisted editorial review; independent human review pending",
     "dimensions": {

@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-05",
+    "version": "2.0.17",
+    "type": "case-status-update",
+    "summary": "Added Luigi Mangione’s December 5 federal sentencing memorandum requesting 25 years, with its mitigation account attributed to the defense. The update also links the state court’s original order dismissing the terrorism-related counts and distinguishes it from the pending state double-jeopardy motion. No sentence has been imposed, and the assessment is unchanged.",
+    "recordsChanged": ["mangione"]
+  },
+  {
     "date": "2026-12-04",
     "version": "2.0.16",
     "type": "case-status-update",

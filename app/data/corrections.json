@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-05",
+    "recordId": "mangione",
+    "type": "case-status-update",
+    "summary": "Recorded the defense’s request for a 25-year federal sentence and linked the New York court’s terrorism-count dismissal. The sentencing request and mitigation arguments are not a sentence or judicial findings on motive.",
+    "changesAssessment": false
+  },
+  {
     "date": "2026-12-04",
     "recordId": "antifa-ost",
     "type": "evidence-clarification",
