@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-06",
+    "version": "2.0.18",
+    "type": "case-status-update",
+    "summary": "Added primary records on four claims: Germany’s federal and Berlin government replies on the blackout and a possible link to separate arson; France’s administrative ruling upholding Jeune Garde’s dissolution; the Minnesota court’s pretrial schedule and a disputed discovery request; and a court exhibit documenting use of a pre-existing federal financial-information tool. These records do not adjudicate the pending criminal charges or establish broader network claims. The headline assessments are unchanged.",
+    "recordsChanged": ["berlin-blackout", "lyon-deranque", "direct-action-minnesota-2026", "administration-policy"]
+  },
+  {
     "date": "2026-12-05",
     "version": "2.0.17",
     "type": "case-status-update",

@@ -267,7 +267,7 @@
     "status": "pending",
     "claim": "A Minneapolis direct-action group with Antifa ties ran a coordinated harassment and violence campaign against law enforcement.",
     "evidence": "An October 22 superseding indictment keeps 15 defendants and eight counts. All 15 are charged with conspiracy to impede or injure federal officers; separate counts against particular defendants allege solicitation and threats, stalking, assault, and property destruction. Fourteen defendants previously pleaded not guilty on July 1; Kyle Wagner separately pleaded not guilty after his transfer. The superseding indictment continues to allege that Direct Action Minnesota included members of local Antifa groups.",
-    "attribution": "The superseding indictment is meaningful evidence of an alleged local organization, but it is a charging instrument rather than proof. On October 7, the district court vacated no-contact restrictions for ten defendants, finding that the government had not justified that pretrial condition; the order did not adjudicate the charges. The precise nature of the claimed Antifa ties must be tested against evidence rather than inferred from protest participation.",
+    "attribution": "The superseding indictment alleges a local organization but does not prove its structure or claimed Antifa ties. On October 7, the district court vacated no-contact restrictions for ten defendants. Sant’s defense has separately asked for more records on federal surveillance and argued that it reached protected First Amendment activity; that is the defense’s position, not a ruling. A November 24 order set a February 23, 2027 pretrial motions deadline and a March 17 motions hearing. It did not set a new trial date or decide the charges.",
     "scope": "Named local group; superseding indictment pending; prior not-guilty pleas; no adjudication",
     "sources": [
       {
@@ -305,9 +305,29 @@
         "sourceType": "court-record",
         "evidenceRole": "judicial procedural ruling",
         "accessedAt": "2026-11-17"
+      },
+      {
+        "label": "U.S. District Court — Pretrial scheduling order",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.329.0.pdf",
+        "title": "United States v. Sant et al., No. 0:26-cr-00115, ECF No. 329",
+        "publisher": "U.S. District Court for the District of Minnesota (CourtListener copy)",
+        "sourceType": "court-record",
+        "evidenceRole": "extended pretrial motions deadline and hearing date for all defendants; not a trial setting",
+        "publishedAt": "2026-11-24",
+        "accessedAt": "2026-12-06"
+      },
+      {
+        "label": "Sant defense — Post-hearing discovery brief",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.327.0_1.pdf",
+        "title": "United States v. Sant, No. 0:26-cr-00115, ECF No. 327, pp. 1–2",
+        "publisher": "Defense counsel (filed in the U.S. District Court for the District of Minnesota; CourtListener copy)",
+        "sourceType": "court-filing",
+        "evidenceRole": "defense’s request for additional surveillance records and its First Amendment argument, not court findings",
+        "publishedAt": "2026-11-21",
+        "accessedAt": "2026-12-06"
       }
     ],
-    "reviewedAt": "2026-11-17",
+    "reviewedAt": "2026-12-06",
     "nextReviewAt": "2026-12-17",
     "reviewer": "OpenAI Codex-assisted editorial review; independent human review pending",
     "dimensions": {

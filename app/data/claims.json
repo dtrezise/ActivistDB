@@ -294,9 +294,9 @@
     "confidence": "High",
     "actors": "An anonymous claimant using the name Vulkangruppe; German federal prosecutors",
     "ideology": "Claimed anarchist / far-left ecological militancy",
-    "finding": "Arson disabled high-voltage cables, cutting power to roughly 45,000 households and 2,200 businesses for about 100 hours. A Vulkangruppe statement claimed the attack, and prosecutors opened a terrorism case.",
-    "context": "Attribution has not been proven in court. An 83-year-old died during the outage, but authorities had not established that the blackout caused her death; public reports described an unclear medical or fall-related cause.",
-    "legalStatus": "Federal terrorism investigation; no adjudicated perpetrator.",
+    "finding": "Arson cut power to roughly 45,000 households and 2,200 businesses for about 100 hours. A statement signed Vulkangruppe claimed responsibility. In a February reply to the Bundestag, the federal government described that attribution as an initial suspicion and said investigators were also considering other possible perpetrators.",
+    "context": "An 83-year-old died during the outage, but the Berlin fire brigade told Tagesspiegel there was no clear evidence that the outage caused her death. Separately, in a November 17 parliamentary reply, Berlin’s Senate said authorities were examining a possible connection to a separate October arson case. It reported no evidence as of November 6 that the October claimant and the Vulkangruppen were the same, connected by origin, or working together.",
+    "legalStatus": "Federal prosecutors opened an investigation against unknown persons on suspicion of terrorist-organization membership and other offenses. No public adjudication of responsibility was found.",
     "sources": [
       {
         "label": "AP — Berlin power outage attack",
@@ -308,13 +308,34 @@
         "accessedAt": "2026-10-07"
       },
       {
-        "label": "DW — Federal terror probe",
-        "url": "https://amp.dw.com/en/german-prosecutors-open-terror-probe-into-berlin-blackout/a-75413616",
-        "title": "DW — Federal terror probe",
-        "publisher": "DW",
-        "sourceType": "reference",
-        "evidenceRole": "additional context",
-        "accessedAt": "2026-10-07"
+        "label": "Bundestag — Federal reply on the January investigation",
+        "url": "https://dserver.bundestag.de/btd/21/043/2104308.pdf",
+        "title": "Bundestag document 21/4308, pp. 3–5, federal reply on the attack on Berlin’s power supply",
+        "publisher": "German Federal Government (published by the Bundestag)",
+        "sourceType": "government-report",
+        "evidenceRole": "scope of the investigation against unknown persons; Vulkangruppe attribution is an initial suspicion, not a finding",
+        "publishedAt": "2026-02-23",
+        "accessedAt": "2026-12-06"
+      },
+      {
+        "label": "Berlin Senate — Reply on possible links to a separate October case",
+        "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/20/SchrAnfr/S20-10017.pdf",
+        "title": "Berlin parliamentary document 20/10017, responses to questions 11–12",
+        "publisher": "Berlin Senate Department for the Interior and Sport",
+        "sourceType": "government-report",
+        "evidenceRole": "official account of the inquiry into a possible connection between incidents, without confirmation of shared actors",
+        "publishedAt": "2026-11-17",
+        "accessedAt": "2026-12-06"
+      },
+      {
+        "label": "Tagesspiegel — Fire brigade on the reported death",
+        "url": "https://www.tagesspiegel.de/podcasts/blackout/aus-dem-einsatzprotokoll-im-blackout-als-berlin-dunkel-wurde-kampften-menschen-um-ihr-leben-15531892.html",
+        "title": "Aus dem Einsatzprotokoll des Stromausfalls: Als Berlin dunkel wurde, kämpften Menschen um ihr Leben",
+        "publisher": "Der Tagesspiegel",
+        "sourceType": "news",
+        "evidenceRole": "direct fire brigade response on the lack of clear evidence linking the 83-year-old’s death to the outage",
+        "publishedAt": "2026-05-03",
+        "accessedAt": "2026-12-06"
       },
       {
         "label": "Stromnetz Berlin — Restoration statement",
@@ -326,8 +347,8 @@
         "accessedAt": "2026-10-07"
       }
     ],
-    "reviewedAt": "2026-10-07",
-    "nextReviewAt": "2027-04-07",
+    "reviewedAt": "2026-12-06",
+    "nextReviewAt": "2027-01-03",
     "reviewer": "OpenAI Codex-assisted editorial review; independent human review pending",
     "dimensions": {
       "event": "confirmed",
@@ -351,8 +372,8 @@
     "actors": "Far-left and far-right participants in a street confrontation; fourteen people have been placed under formal investigation",
     "ideology": "Several suspects were linked to radical antifascism or the dissolved Jeune Garde; Deranque was a nationalist / far-right activist",
     "finding": "The core attribution is supported by the investigation. Deranque died from brain injuries after violence involving ultra-left participants; by September 24, fourteen people had been placed under formal investigation, including five newly charged suspects.",
-    "context": "The speech omits that the victim was an active far-right militant and that the death followed a clash between rival political groups near an event. Those facts do not excuse the killing, but they matter to classifying the event. On October 28, anti-terrorism police questioned Jeune Garde cofounder and LFI lawmaker Raphaël Arnault in a voluntary interview; reporting did not say he was charged, and the interview does not establish command or culpability. On November 12, a judge released one defendant charged with murder under judicial supervision; the prosecutor sought immediate review to return him to pretrial detention. That custody dispute does not resolve the charge.",
-    "legalStatus": "Fourteen people remain under formal investigation. On November 12, one defendant charged with murder was released under judicial supervision, and the Lyon prosecutor sought immediate review to restore pretrial detention. Raphaël Arnault was questioned voluntarily on October 28, but reporting did not identify him as charged. All defendants remain presumed innocent.",
+    "context": "The speech omits that Deranque was an active far-right militant and that the fatal attack followed a clash between rival political groups. France’s Conseil d’État upheld the June 2025 dissolution of Jeune Garde on April 30, 2026, citing evidence of prior intimidation and incitement to violence. The administrative ruling concerned conduct before the dissolution decree. It was not a terrorism designation and did not decide who was responsible for Deranque’s death.",
+    "legalStatus": "Fourteen people remain under formal investigation. On November 12, one defendant charged with murder was released under judicial supervision, and the Lyon prosecutor sought review to restore pretrial detention. Anti-terrorism police questioned Jeune Garde cofounder and LFI lawmaker Raphaël Arnault voluntarily in late October. As of December 6, public reporting did not identify him as formally charged in the case; his lawyer denies his involvement. All defendants remain presumed innocent.",
     "sources": [
       {
         "label": "AP — Eleven arrested",
@@ -399,9 +420,29 @@
         "evidenceRole": "current custody and appeal status",
         "publishedAt": "2026-11-12",
         "accessedAt": "2026-11-16"
+      },
+      {
+        "label": "Conseil d’État — Jeune Garde dissolution ruling",
+        "url": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-04-30/506860",
+        "title": "Conseil d’État, 30 April 2026, No. 506860, paras. 7–12",
+        "publisher": "Conseil d’État",
+        "sourceType": "court-record",
+        "evidenceRole": "administrative judgment upholding the dissolution on public-order grounds; no finding on the later homicide",
+        "publishedAt": "2026-04-30",
+        "accessedAt": "2026-12-06"
+      },
+      {
+        "label": "Le Monde — Arnault’s case status and lawyer’s response",
+        "url": "https://www.lemonde.fr/politique/article/2026/12/06/mort-de-quentin-deranque-le-porte-parole-du-gouvernement-encourage-le-depute-lfi-raphael-arnault-a-demissionner_6818788_823449.html",
+        "title": "Mort de Quentin Deranque : le porte-parole du gouvernement appelle le député LFI Raphaël Arnault à démissionner",
+        "publisher": "Le Monde",
+        "sourceType": "news",
+        "evidenceRole": "current procedural status and attributed denial; not independent authentication of private messages",
+        "publishedAt": "2026-12-06",
+        "accessedAt": "2026-12-06"
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-06",
     "nextReviewAt": "2026-12-16",
     "reviewer": "OpenAI Codex-assisted editorial review; independent human review pending",
     "dimensions": {
@@ -1641,7 +1682,7 @@
     "actors": "White House, State Department, Treasury, DOJ, FBI, and foreign partners",
     "ideology": "Policy targets “Antifa” and broadly described anti-capitalist, anti-Christian, migration, race, and gender extremism",
     "finding": "The listed executive actions, designations, reward offer, workshops, July 2026 visa-restriction policy, and August 2026 Treasury sanctions occurred. The May 2026 U.S. Counterterrorism Strategy also formally lists violent left-wing extremists, including anarchists and anti-fascists, among three major terror-group categories and makes them a national counterterrorism priority.",
-    "context": "U.S. law has no general domestic-terrorist-organization designation regime. Labeling domestic “Antifa” does not create one, and civil-liberties experts warn NSPM-7’s ideology-based language can sweep in protected speech and association. The visa policy reaches support, incitement, logistics, financing, and broadly described economic sabotage. The counterterrorism strategy says the government will map domestic groups and their alleged ties to international organizations “like Antifa”; that is an official policy and threat assessment, not proof of any particular membership, tie, or crime. Government designation or sanction proves a policy choice and legal consequence, not every underlying network claim.",
+    "context": "U.S. law has no general domestic-terrorist-organization designation regime. Labeling domestic “Antifa” does not create one, and civil-liberties experts warn NSPM-7’s ideology-based language can sweep in protected speech and association. The visa policy reaches support, incitement, logistics, financing, and broadly described economic sabotage. The counterterrorism strategy says the government will map domestic groups and their alleged international ties; that is not proof of any particular tie or crime. Separately, an exhibit filed in United States v. Sant documents use of the pre-existing PATRIOT Act Section 314(a) financial-information process in the Minnesota investigation. The public exhibit does not establish whether the request was based on suspected terrorism or money laundering, or that anyone investigated committed either offense.",
     "legalStatus": "Active executive policy; scope and implementation subject to constitutional and statutory limits.",
     "sources": [
       {
@@ -1706,9 +1747,38 @@
         "sourceType": "government-report",
         "evidenceRole": "official strategy and threat framing",
         "accessedAt": "2026-11-16"
+      },
+      {
+        "label": "Federal court exhibit — Section 314(a) correspondence",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.244.0_1.pdf",
+        "title": "United States v. Sant, No. 0:26-cr-00115, ECF No. 244, Exhibit 50",
+        "publisher": "U.S. District Court for the District of Minnesota (defense exhibit; CourtListener copy)",
+        "sourceType": "court-filing",
+        "evidenceRole": "agency correspondence documenting a financial-information request, not its predicate or a finding of wrongdoing",
+        "publishedAt": "2026-08-26",
+        "accessedAt": "2026-12-06"
+      },
+      {
+        "label": "eCFR — Section 314(a) information-sharing rule",
+        "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-E/section-1010.520",
+        "title": "31 C.F.R. § 1010.520(b), information requests based on credible evidence concerning terrorist activity or money laundering",
+        "publisher": "Electronic Code of Federal Regulations",
+        "sourceType": "government",
+        "evidenceRole": "regulatory authority and scope; does not establish what predicate was asserted in Sant",
+        "accessedAt": "2026-12-06"
+      },
+      {
+        "label": "NPR — Reporting on financial-information requests",
+        "url": "https://www.kpbs.org/news/national/2026/12/01/how-the-white-house-is-targeting-the-left-using-a-post-9-11-playbook",
+        "title": "How the White House is targeting the left using a post-9/11 playbook",
+        "publisher": "NPR (via KPBS)",
+        "sourceType": "news",
+        "evidenceRole": "independent reporting on the Minnesota request, the defense position, and the lack of a public agency explanation of its predicate",
+        "publishedAt": "2026-12-01",
+        "accessedAt": "2026-12-06"
       }
     ],
-    "reviewedAt": "2026-11-16",
+    "reviewedAt": "2026-12-06",
     "nextReviewAt": "2026-12-16",
     "reviewer": "OpenAI Codex-assisted editorial review; independent human review pending",
     "dimensions": {

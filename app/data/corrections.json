@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-06",
+    "recordId": "berlin-blackout",
+    "type": "evidence-clarification",
+    "summary": "Replaced speculation about the 83-year-old’s cause of death with the fire brigade’s stated evidentiary limit. Added official records distinguishing suspicion in the January arson investigation from a possible but unconfirmed link to a separate October case.",
+    "changesAssessment": false
+  },
+  {
+    "date": "2026-12-06",
+    "recordId": "lyon-deranque",
+    "type": "evidence-clarification",
+    "summary": "Added the Conseil d’État ruling on Jeune Garde’s dissolution and distinguished that administrative judgment from the ongoing homicide investigation.",
+    "changesAssessment": false
+  },
+  {
     "date": "2026-12-05",
     "recordId": "mangione",
     "type": "case-status-update",
