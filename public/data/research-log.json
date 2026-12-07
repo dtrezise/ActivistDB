@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-07",
+    "version": "2.0.19",
+    "type": "case-status-update",
+    "summary": "Added the Munich court’s record of Hanna S.’s defense appeal, the separate six-defendant Düsseldorf trial, and the Budapest appellate ruling’s narrower findings on participation. Also recorded a Pisa civil order restoring the bank account of the association linked to Autistici/Inventati without altering U.S. sanctions. The evidence still supports a specific cross-border network, not an integrated global command.",
+    "recordsChanged": ["antifa-ost", "transnational-antifa-network"]
+  },
+  {
     "date": "2026-12-06",
     "version": "2.0.18",
     "type": "case-status-update",

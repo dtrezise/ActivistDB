@@ -3,11 +3,12 @@
     "id": "antifa-ost",
     "priority": "high",
     "nextReviewAt": "2027-01-06",
-    "query": "\"Antifa Ost\" OR \"Budapest-Komplex\" OR \"Zaid Altayeb\" OR (\"Lina E.\" AND Beugehaft)",
+    "query": "\"Antifa Ost\" OR \"Budapest-Komplex\" OR \"Zaid Altayeb\" OR (\"Lina E.\" AND Beugehaft) OR (\"Hanna S.\" AND Revision AND Budapest)",
     "signals": ["judgment", "appeal", "surrender decision", "Urteil", "Revision", "kiadatás", "Beugehaft", "Verfassungsbeschwerde"],
     "urls": [
       "https://www.justiz.bayern.de/gerichte-und-behoerden/oberlandesgerichte/muenchen/presse/2025/67.php",
-      "https://hvg.hu/itthon/20261126_antifaugy-szir-gyanusitott-kiadatas-franciaorszag-birosag-dontes"
+      "https://hvg.hu/itthon/20261126_antifaugy-szir-gyanusitott-kiadatas-franciaorszag-birosag-dontes",
+      "https://www.olg-duesseldorf.nrw.de/behoerde/presse/Presse_aktuell/20251114_PM_Hauptverhandlung-_III-7-St-1-25/Anlage-PM-43-Terminuebersicht-Budapest-Komplex_.pdf"
     ]
   },
   {

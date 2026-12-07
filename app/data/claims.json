@@ -1502,9 +1502,9 @@
     "confidence": "Medium",
     "actors": "Antifa Ost; Informal Anarchist Federation / International Revolutionary Front; Armed Proletarian Justice; Revolutionary Class Self-Defense; diffuse antifascist militants",
     "ideology": "Anarchist, anti-capitalist, and militant antifascist tendencies",
-    "finding": "Some named groups commit real violence. German and Hungarian judgments in the Budapest assault cases document cross-border activity by a specific militant network; they do not establish coordination between the groups named here. FAI/FRI uses a transnational franchise-like label. In August 2026, Treasury sanctioned Autistici/Inventati for alleged material support and sanctioned Palestine Action and Masar Badil under counterterrorism authority.",
+    "finding": "German and Hungarian judgments in the Budapest assault cases document cross-border activity by a specific militant network, not coordination between the groups named here. The Budapest appeals court also narrowed some defendants’ roles from joint perpetration to aiding; the judgments should not be read as proof of identical roles or membership for all defendants. FAI/FRI uses a transnational franchise-like label. In August 2026, Treasury sanctioned Autistici/Inventati for alleged material support and sanctioned Palestine Action and Masar Badil under counterterrorism authority.",
     "context": "Public evidence still does not establish a single command, shared financial system, training pipeline, or safe-house network joining these groups across Europe and the Americas. The August action demonstrates the administration’s widening use of financial authorities; Treasury’s public notice states its findings but does not disclose underlying evidence sufficient to validate every network inference independently.",
-    "legalStatus": "Multiple foreign groups and support entities designated or sanctioned by the U.S.; executive designation is legally consequential but not a criminal conviction or proof of every asserted tie.",
+    "legalStatus": "The U.S. designations and sanctions are executive actions, not criminal convictions. On November 20, 2026, a Pisa civil court ordered Banca Etica to restore access to the account of AI ODV, the association linked to Autistici/Inventati. The court found no Italian legal or contractual basis for the bank’s blanket restriction. The order did not lift the U.S. sanctions or decide the underlying allegations.",
     "sources": [
       {
         "label": "AP — Four designations and thin links",
@@ -1561,9 +1561,39 @@
         "evidenceRole": "court reporting on final convictions and defendant-specific sentences",
         "publishedAt": "2026-09-30",
         "accessedAt": "2026-11-26"
+      },
+      {
+        "label": "MTI — Budapest appellate ruling and changes to the offenses",
+        "url": "https://mti.hu/hirek/2026/09/30/antifa-jogerosen-bunosnek-mondta-ki-birosag-vadlottakat",
+        "title": "Antifa-per: jogerősen is bűnösnek mondta ki a bíróság a vádlottakat",
+        "publisher": "Hungarian News Agency (MTI)",
+        "sourceType": "news",
+        "evidenceRole": "courtroom reporting on reclassification of conduct and the distinction between offense descriptions and sentencing",
+        "publishedAt": "2026-09-30",
+        "accessedAt": "2026-12-07"
+      },
+      {
+        "label": "Il Tirreno — Pisa order restoring the account",
+        "url": "https://www.iltirreno.it/pisa/cronaca/2026/11/21/news/collettivo-finito-nella-black-list-degli-usa-il-tribunale-di-pisa-riapre-il-conto-corrente-1.100945542",
+        "title": "Pisa civil court’s November 20 order in AI ODV v. Banca Popolare Etica, No. 2491/2026 (court reporting)",
+        "publisher": "Il Tirreno",
+        "sourceType": "news",
+        "evidenceRole": "independent reporting on urgent civil relief and the scope of the Italian court’s order",
+        "publishedAt": "2026-11-21",
+        "accessedAt": "2026-12-07"
+      },
+      {
+        "label": "Banca Etica — Response to the Pisa order",
+        "url": "https://www.bancaetica.it/area-stampa/ordinanza-del-tribunale-di-pisa-sul-conto-dellassociazione-ai-odv/",
+        "title": "Ordinanza del Tribunale di Pisa sul conto dell’Associazione AI ODV",
+        "publisher": "Banca Etica",
+        "sourceType": "reference",
+        "evidenceRole": "bank’s direct confirmation of the account-restoration order and announced decision not to appeal",
+        "publishedAt": "2026-11-20",
+        "accessedAt": "2026-12-07"
       }
     ],
-    "reviewedAt": "2026-11-26",
+    "reviewedAt": "2026-12-07",
     "nextReviewAt": "2027-04-07",
     "reviewer": "OpenAI Codex-assisted editorial review; independent human review pending",
     "dimensions": {
