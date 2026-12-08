@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-08",
+    "recordId": "charlie-kirk",
+    "type": "evidence-clarification",
+    "summary": "Added the written scheduling order and distinguished an inconclusive firearms examination and disputed further testing from a court finding.",
+    "changesAssessment": false
+  },
+  {
+    "date": "2026-12-08",
+    "recordId": "lyon-deranque",
+    "type": "evidence-clarification",
+    "summary": "Added investigative-file reporting on the rival groups and distinguished reported contacts involving Raphaël Arnault from evidence that he directed the attack.",
+    "changesAssessment": false
+  },
+  {
     "date": "2026-12-07",
     "recordId": "antifa-ost",
     "type": "evidence-clarification",

@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-08",
+    "version": "2.0.20",
+    "type": "case-status-update",
+    "summary": "Added the Utah court’s written scheduling order and the pending forensic-testing dispute in the Charlie Kirk case; a defense declaration and reporting about an undercover recording in the Direct Action Minnesota case; independent investigative-file reporting clarifying the rival groups in Lyon; and the separate German arrest and detention of Rexhino Abazaj in the Budapest cases. These updates do not establish criminal guilt, motive, or broader organizational direction. Assessments are unchanged.",
+    "recordsChanged": ["charlie-kirk", "direct-action-minnesota-2026", "lyon-deranque", "antifa-ost"]
+  },
+  {
     "date": "2026-12-07",
     "version": "2.0.19",
     "type": "case-status-update",

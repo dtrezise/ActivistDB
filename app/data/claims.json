@@ -372,8 +372,8 @@
     "actors": "Far-left and far-right participants in a street confrontation; fourteen people have been placed under formal investigation",
     "ideology": "Several suspects were linked to radical antifascism or the dissolved Jeune Garde; Deranque was a nationalist / far-right activist",
     "finding": "The core attribution is supported by the investigation. Deranque died from brain injuries after violence involving ultra-left participants; by September 24, fourteen people had been placed under formal investigation, including five newly charged suspects.",
-    "context": "The speech omits that Deranque was an active far-right militant and that the fatal attack followed a clash between rival political groups. France’s Conseil d’État upheld the June 2025 dissolution of Jeune Garde on April 30, 2026, citing evidence of prior intimidation and incitement to violence. The administrative ruling concerned conduct before the dissolution decree. It was not a terrorism designation and did not decide who was responsible for Deranque’s death.",
-    "legalStatus": "Fourteen people remain under formal investigation. On November 12, one defendant charged with murder was released under judicial supervision, and the Lyon prosecutor sought review to restore pretrial detention. Anti-terrorism police questioned Jeune Garde cofounder and LFI lawmaker Raphaël Arnault voluntarily in late October. As of December 6, public reporting did not identify him as formally charged in the case; his lawyer denies his involvement. All defendants remain presumed innocent.",
+    "context": "The speech omits that Deranque was a far-right militant and that the fatal beating followed a clash between antifascists and far-right activists who had organized to support a demonstration by the identitarian group Némésis. Le Monde and Mediapart reviewed the investigative file; Mediapart reported that the Némésis security detail included neo-Nazi militants. That context does not shift responsibility for the fatal blows. France’s Conseil d’État upheld the June 2025 dissolution of Jeune Garde on April 30, 2026, citing prior intimidation and incitement to violence. That administrative ruling was not a terrorism designation and did not decide who was responsible for Deranque’s death.",
+    "legalStatus": "Fourteen people have been placed under formal investigation. On November 12, one defendant charged with murder was released under judicial supervision, and the Lyon prosecutor sought review to restore pretrial detention. Anti-terrorism police questioned Jeune Garde cofounder and LFI lawmaker Raphaël Arnault voluntarily in late October. News reports describe communications between him and antifascist activists; they do not establish that he directed the attack. No formal charge against Arnault in this case was found in publicly available reporting, and his lawyer denies his involvement. All defendants remain presumed innocent.",
     "sources": [
       {
         "label": "AP — Eleven arrested",
@@ -440,9 +440,29 @@
         "evidenceRole": "current procedural status and attributed denial; not independent authentication of private messages",
         "publishedAt": "2026-12-06",
         "accessedAt": "2026-12-06"
+      },
+      {
+        "label": "Le Monde — Investigative-file reconstruction",
+        "url": "https://www.lemonde.fr/en/france/article/2026/08/04/a-mirror-of-political-violence-how-a-far-right-activist-was-killed-in-lyon_6756160_7.html",
+        "title": "A mirror of political violence: How a far-right activist was killed in Lyon",
+        "publisher": "Le Monde",
+        "sourceType": "news",
+        "evidenceRole": "independent file-based reconstruction of the rival groups and the role of Némésis supporters",
+        "publishedAt": "2026-08-04",
+        "accessedAt": "2026-12-08"
+      },
+      {
+        "label": "Mediapart — Investigative-file reporting",
+        "url": "https://www.mediapart.fr/journal/france/081226/mort-de-quentin-deranque-les-revelations-de-l-enquete",
+        "title": "Mort de Quentin Deranque : les révélations de l’enquête",
+        "publisher": "Mediapart",
+        "sourceType": "news",
+        "evidenceRole": "file-based reporting on the far-right security detail and Arnault’s contacts; not a ruling or evidence of command",
+        "publishedAt": "2026-12-08",
+        "accessedAt": "2026-12-08"
       }
     ],
-    "reviewedAt": "2026-12-06",
+    "reviewedAt": "2026-12-08",
     "nextReviewAt": "2026-12-16",
     "reviewer": "OpenAI Codex-assisted editorial review; independent human review pending",
     "dimensions": {
@@ -1428,8 +1448,8 @@
     "actors": "Tyler Robinson, accused of killing Charlie Kirk",
     "ideology": "Alleged anti-fascist and pro-LGBTQ grievances; no demonstrated organizational membership",
     "finding": "A judge found probable cause to send all seven counts to trial. Charging evidence and alleged messages support a political motive hostile to Kirk and can reasonably be coded as left-wing if proven.",
-    "context": "A probable-cause ruling is not a verdict. Robinson pleaded not guilty, and the available evidence describes an individual defendant, not a cell or transnational network. “Greatest” is opinion, not a factual claim.",
-    "legalStatus": "Bound over for trial on all counts September 1, 2026; pleaded not guilty. On November 9, the court scheduled jury selection for June 21, 2028, and reserved 105 court days for the trial. Robinson is presumed innocent.",
+    "context": "A probable-cause ruling is not a verdict. The available evidence describes an individual defendant, not a cell or transnational network. A federal firearms examiner could neither match a recovered bullet fragment to the rifle nor rule the rifle out, according to preliminary-hearing testimony cited in a November 16 prosecution filing. The prosecution seeks further testing and the defense has objected. The inconclusive result is not a finding for either side. “Greatest” is opinion, not a factual claim.",
+    "legalStatus": "Bound over for trial on all counts September 1, 2026; pleaded not guilty. The court’s November 9 order set jury selection for June 21, 2028, reserved 105 court days, and directed both sides to file initial progress reports by December 14, 2026. KSL reported a January 14, 2027 pretrial hearing. No public ruling on the proposed additional testing was located. Robinson is presumed innocent.",
     "sources": [
       {
         "label": "AP — Preliminary hearing",
@@ -1476,10 +1496,40 @@
         "evidenceRole": "current scheduling status",
         "publishedAt": "2026-11-09",
         "accessedAt": "2026-11-10"
+      },
+      {
+        "label": "Utah Fourth District Court — Trial setting and case management order",
+        "url": "https://www.mediamogul.news/dockets/robinson/808-2026-11-09-trial-setting-and-case-management-order.pdf",
+        "title": "State v. Robinson, No. 251403576, Dkt. 808, pp. 1, 5 and 15",
+        "publisher": "Utah Fourth Judicial District Court (public docket copy)",
+        "sourceType": "court-record",
+        "evidenceRole": "operative trial schedule and initial progress-report deadline, not a merits ruling",
+        "publishedAt": "2026-11-09",
+        "accessedAt": "2026-12-08"
+      },
+      {
+        "label": "Utah prosecution — Response on proposed testing",
+        "url": "https://www.mediamogul.news/dockets/robinson/814-2026-11-16-memorandum-in-opposition-to-defendant-s-motion-for-an-order-prohibitin.pdf#page=2",
+        "title": "State v. Robinson, No. 251403576, Dkt. 814, pp. 1–3",
+        "publisher": "Utah County Attorney’s Office (public docket copy)",
+        "sourceType": "court-filing",
+        "evidenceRole": "prosecution position, citation to the inconclusive examiner testimony, and disputed request for further testing",
+        "publishedAt": "2026-11-16",
+        "accessedAt": "2026-12-08"
+      },
+      {
+        "label": "KSL — January pretrial hearing",
+        "url": "https://www.ksl.com/article/51644704/watch-schedule-to-be-set-at-tyler-robinson-hearing-may-include-jury-trial",
+        "title": "Jury trial for Tyler Robinson scheduled to last 105 days in summer 2028",
+        "publisher": "KSL",
+        "sourceType": "news",
+        "evidenceRole": "independent courtroom report of the January 14 pretrial hearing date",
+        "publishedAt": "2026-11-09",
+        "accessedAt": "2026-12-08"
       }
     ],
-    "reviewedAt": "2026-11-10",
-    "nextReviewAt": "2026-12-10",
+    "reviewedAt": "2026-12-08",
+    "nextReviewAt": "2026-12-14",
     "reviewer": "OpenAI Codex-assisted editorial review; independent human review pending",
     "dimensions": {
       "event": "confirmed",

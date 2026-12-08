@@ -267,7 +267,7 @@
     "status": "pending",
     "claim": "A Minneapolis direct-action group with Antifa ties ran a coordinated harassment and violence campaign against law enforcement.",
     "evidence": "An October 22 superseding indictment keeps 15 defendants and eight counts. All 15 are charged with conspiracy to impede or injure federal officers; separate counts against particular defendants allege solicitation and threats, stalking, assault, and property destruction. Fourteen defendants previously pleaded not guilty on July 1; Kyle Wagner separately pleaded not guilty after his transfer. The superseding indictment continues to allege that Direct Action Minnesota included members of local Antifa groups.",
-    "attribution": "The superseding indictment alleges a local organization but does not prove its structure or claimed Antifa ties. On October 7, the district court vacated no-contact restrictions for ten defendants. Sant’s defense has separately asked for more records on federal surveillance and argued that it reached protected First Amendment activity; that is the defense’s position, not a ruling. A November 24 order set a February 23, 2027 pretrial motions deadline and a March 17 motions hearing. It did not set a new trial date or decide the charges.",
+    "attribution": "The superseding indictment alleges a local organization but does not prove its structure or claimed Antifa ties. On October 7, the district court vacated no-contact restrictions for ten defendants. On December 3, Sant’s lawyers filed a federal investigative report and a government-produced recording in support of their surveillance discovery motion. MPR News reported that an undercover Homeland Security agent invoked Alex Pretti’s killing in a voice memo used to gain access to the group’s chats. The defense argues the investigation reached protected First Amendment activity. The filing is not a ruling on that argument or on guilt. A November 24 order set a February 23, 2027 pretrial motions deadline and a March 17 hearing, not a trial date. All defendants are presumed innocent.",
     "scope": "Named local group; superseding indictment pending; prior not-guilty pleas; no adjudication",
     "sources": [
       {
@@ -325,9 +325,29 @@
         "evidenceRole": "defense’s request for additional surveillance records and its First Amendment argument, not court findings",
         "publishedAt": "2026-11-21",
         "accessedAt": "2026-12-06"
+      },
+      {
+        "label": "Sant defense — Declaration on undercover evidence",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.332.0.pdf",
+        "title": "United States v. Sant, No. 0:26-cr-00115, Third Declaration of Kevin C. Riach, ECF No. 332, ¶¶ 2–3",
+        "publisher": "Defense counsel (filed in the U.S. District Court for the District of Minnesota; CourtListener copy)",
+        "sourceType": "court-filing",
+        "evidenceRole": "identifies the government-produced report and audio submitted as exhibits to the pending discovery motion; not a court finding",
+        "publishedAt": "2026-12-03",
+        "accessedAt": "2026-12-08"
+      },
+      {
+        "label": "MPR News — Reporting on the undercover recording",
+        "url": "https://www.mprnews.org/story/2026/12/07/undercover-agent-faked-grief-over-pretti-killing-to-infiltrate-protest-group",
+        "title": "Undercover agent faked grief over Pretti killing to infiltrate protest group",
+        "publisher": "MPR News",
+        "sourceType": "news",
+        "evidenceRole": "independent account with audio, defense response, and the agency’s decision not to comment on ongoing litigation",
+        "publishedAt": "2026-12-07",
+        "accessedAt": "2026-12-08"
       }
     ],
-    "reviewedAt": "2026-12-06",
+    "reviewedAt": "2026-12-08",
     "nextReviewAt": "2026-12-17",
     "reviewer": "OpenAI Codex-assisted editorial review; independent human review pending",
     "dimensions": {
@@ -417,7 +437,7 @@
     "status": "confirmed",
     "claim": "A named European Antifa group organized cross-border assaults on perceived far-right targets.",
     "evidence": "Lina E.’s 2023 Dresden conviction became final in March 2025. Munich sentenced Hanna S. to five years in September 2025 for membership in a criminal association and aggravated assault in two Budapest attacks. It rejected attempted murder for lack of intent to kill. Her defense appealed; taz reported in April 2026 that federal prosecutors withdrew their own appeal. No public ruling on the defense appeal was located. On September 30, 2026, the Budapest appeals court upheld Maja T.’s conviction and reduced the sentence from eight to seven years. Hungarian courtroom reporting says the court reclassified some conduct from joint perpetration to aiding, and removed references to commission in a criminal organization from the offense descriptions while retaining the related rules for sentencing.",
-    "attribution": "The judgments support attribution to a specific militant network with cross-border activity, not a single global Antifa command. Germany’s Federal Constitutional Court held that the order authorizing Maja T.’s surrender to Hungary violated EU fundamental-rights protections; it did not decide guilt. Separate trials include the Dresden proceeding, which continued against six defendants after another defendant’s case was severed and that defendant died without a verdict, and the Düsseldorf trial that opened in January 2026 against six defendants on related allegations. They are presumed innocent. On September 23 and October 7, 2026, the Federal Constitutional Court temporarily suspended two orders to detain Lina E. to compel her testimony after she invoked her right against self-incrimination: one in the Dresden trial and one in a related investigation. Neither order decides the merits of the corresponding constitutional complaint or alters her final conviction. AFP reported that the Paris Court of Appeal deferred its decision on Hungary’s surrender request for Zaid Altayeb until January 6, 2027. Altayeb denies the allegations and is presumed innocent.",
+    "attribution": "The judgments support attribution to a specific militant network with cross-border activity, not a single global Antifa command. Germany’s Federal Constitutional Court held that the order authorizing Maja T.’s surrender to Hungary violated EU fundamental-rights protections; it did not decide guilt. Separate trials include the Dresden proceeding, which continued against six defendants after another defendant’s case was severed and that defendant died without a verdict, and the Düsseldorf trial that opened in January 2026 against six defendants on related allegations. They are presumed innocent. On September 23 and October 7, 2026, the Federal Constitutional Court temporarily suspended two orders to detain Lina E. to compel her testimony after she invoked her right against self-incrimination: one in the Dresden trial and one in a related investigation. Neither order decides the merits of the corresponding constitutional complaint or alters her final conviction. Separately, German federal prosecutors confirmed to taz that Rexhino Abazaj was arrested after turning himself in on October 15. His lawyer said on December 8 that he remained in German pretrial detention; no public German indictment or trial date was located. AFP reported that the Paris Court of Appeal deferred its separate decision on Hungary’s surrender request for Zaid Altayeb until January 6, 2027. Altayeb denies the allegations. Both men are presumed innocent.",
     "scope": "Specific cross-border network; defendant-specific judgments and unresolved proceedings",
     "sources": [
       {
@@ -575,9 +595,29 @@
         "evidenceRole": "surrender hearing status and the accused person’s denial",
         "publishedAt": "2026-11-26",
         "accessedAt": "2026-11-26"
+      },
+      {
+        "label": "taz — German prosecutor confirms Abazaj’s arrest",
+        "url": "https://taz.de/Gesucht-wegen-Angriffen-in-Budapest/!6222147/",
+        "title": "Gesucht wegen Angriffen in Budapest: Antifaschist Gino Abazaj stellt sich der Polizei in Hannover",
+        "publisher": "die tageszeitung (taz)",
+        "sourceType": "news",
+        "evidenceRole": "prosecutor and defense counsel confirm the arrest after voluntary surrender; allegations are not findings",
+        "publishedAt": "2026-10-16",
+        "accessedAt": "2026-12-08"
+      },
+      {
+        "label": "junge Welt — Interview with Abazaj’s defense lawyer",
+        "url": "https://www.jungewelt.de/artikel/534804.fall-gino-im-budapest-komplex-jeder-brief-wird-gelesen-jedes-telefonat-mitgeh%C3%B6rt.html",
+        "title": "Fall Gino im »Budapest-Komplex«: »Jeder Brief wird gelesen, jedes Telefonat mitgehört«",
+        "publisher": "junge Welt",
+        "sourceType": "news",
+        "evidenceRole": "defense counsel’s December 8 account of continuing custody, not a filed indictment or official trial schedule",
+        "publishedAt": "2026-12-08",
+        "accessedAt": "2026-12-08"
       }
     ],
-    "reviewedAt": "2026-12-07",
+    "reviewedAt": "2026-12-08",
     "nextReviewAt": "2027-01-06",
     "reviewer": "OpenAI Codex-assisted editorial review; independent human review pending",
     "dimensions": {

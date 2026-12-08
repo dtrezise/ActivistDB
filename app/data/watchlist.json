@@ -3,7 +3,7 @@
     "id": "antifa-ost",
     "priority": "high",
     "nextReviewAt": "2027-01-06",
-    "query": "\"Antifa Ost\" OR \"Budapest-Komplex\" OR \"Zaid Altayeb\" OR (\"Lina E.\" AND Beugehaft) OR (\"Hanna S.\" AND Revision AND Budapest)",
+    "query": "\"Antifa Ost\" OR \"Budapest-Komplex\" OR \"Zaid Altayeb\" OR (\"Lina E.\" AND Beugehaft) OR (\"Hanna S.\" AND Revision AND Budapest) OR \"Rexhino Abazaj\"",
     "signals": ["judgment", "appeal", "surrender decision", "Urteil", "Revision", "kiadatás", "Beugehaft", "Verfassungsbeschwerde"],
     "urls": [
       "https://www.justiz.bayern.de/gerichte-und-behoerden/oberlandesgerichte/muenchen/presse/2025/67.php",
@@ -67,10 +67,13 @@
   {
     "id": "charlie-kirk",
     "priority": "high",
-    "nextReviewAt": "2026-12-10",
+    "nextReviewAt": "2026-12-14",
     "query": "\"Tyler Robinson\" AND \"Charlie Kirk\"",
-    "signals": ["trial date", "motion", "verdict", "motive", "organizational link"],
-    "urls": ["https://apnews.com/article/1ca0cee0ac75f872037752c2f601b54b"]
+    "signals": ["trial date", "motion", "verdict", "motive", "organizational link", "forensic testing"],
+    "urls": [
+      "https://apnews.com/article/1ca0cee0ac75f872037752c2f601b54b",
+      "https://www.mediamogul.news/dockets/robinson/808-2026-11-09-trial-setting-and-case-management-order.pdf"
+    ]
   },
   {
     "id": "trump-attempts",
