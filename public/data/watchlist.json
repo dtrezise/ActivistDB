@@ -113,6 +113,17 @@
     ]
   },
   {
+    "id": "transnational-antifa-network",
+    "priority": "high",
+    "nextReviewAt": "2027-01-20",
+    "query": "(\"Autistici/Inventati\" OR \"AI ODV\") AND (Amsterdam OR beslag OR sequestro OR sanctions)",
+    "signals": ["hearing", "judgment", "uitspraak", "seizure", "transfer", "sanctions"],
+    "urls": [
+      "https://waag.org/nl/article/ai-odv-dient-klaagschrift-bij-rechtbank-na-inbeslagename-server/",
+      "https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?did=2026D58258&id=2026D58258"
+    ]
+  },
+  {
     "id": "administration-policy",
     "priority": "high",
     "nextReviewAt": "2026-12-16",

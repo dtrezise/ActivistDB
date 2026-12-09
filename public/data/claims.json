@@ -1554,7 +1554,7 @@
     "ideology": "Anarchist, anti-capitalist, and militant antifascist tendencies",
     "finding": "German and Hungarian judgments in the Budapest assault cases document cross-border activity by a specific militant network, not coordination between the groups named here. The Budapest appeals court also narrowed some defendants’ roles from joint perpetration to aiding; the judgments should not be read as proof of identical roles or membership for all defendants. FAI/FRI uses a transnational franchise-like label. In August 2026, Treasury sanctioned Autistici/Inventati for alleged material support and sanctioned Palestine Action and Masar Badil under counterterrorism authority.",
     "context": "Public evidence still does not establish a single command, shared financial system, training pipeline, or safe-house network joining these groups across Europe and the Americas. The August action demonstrates the administration’s widening use of financial authorities; Treasury’s public notice states its findings but does not disclose underlying evidence sufficient to validate every network inference independently.",
-    "legalStatus": "The U.S. designations and sanctions are executive actions, not criminal convictions. On November 20, 2026, a Pisa civil court ordered Banca Etica to restore access to the account of AI ODV, the association linked to Autistici/Inventati. The court found no Italian legal or contractual basis for the bank’s blanket restriction. The order did not lift the U.S. sanctions or decide the underlying allegations.",
+    "legalStatus": "The U.S. designations and sanctions are executive actions, not criminal convictions. On November 20, 2026, a Pisa civil court ordered Banca Etica to restore AI ODV’s account, finding no Italian legal or contractual basis for the blanket restriction. It did not lift U.S. sanctions or decide the allegations. In a separate proceeding, AI ODV challenged the October 13 seizure of an Autistici/Inventati server by Dutch police under a U.S. mutual legal assistance request. Waag Futurelab reports that the Amsterdam hearing was moved from December 9 to January 20, 2027. Dutch prosecutors said in October that the seized data had not been shared with the U.S. No later transfer or Dutch ruling on the seizure was verified. The seizure does not show that Dutch authorities adopted the U.S. designation or that the alleged network exists.",
     "sources": [
       {
         "label": "AP — Four designations and thin links",
@@ -1641,10 +1641,40 @@
         "evidenceRole": "bank’s direct confirmation of the account-restoration order and announced decision not to appeal",
         "publishedAt": "2026-11-20",
         "accessedAt": "2026-12-07"
+      },
+      {
+        "label": "NOS — Dutch prosecutors’ account of the seizure",
+        "url": "https://nos.nl/artikel/2635259-nederlandse-cloudsector-eist-opheldering-over-inbeslagname-server-op-verzoek-vs",
+        "title": "Nederlandse cloudsector eist opheldering over inbeslagname server op verzoek VS",
+        "publisher": "Nederlandse Omroep Stichting (NOS), quoting the prosecutor’s written response to ANP",
+        "sourceType": "news",
+        "evidenceRole": "prosecutors confirm the treaty basis and say data had not been shared at the time; not evidence of the U.S. investigative predicate or a later transfer",
+        "publishedAt": "2026-10-16",
+        "accessedAt": "2026-12-09"
+      },
+      {
+        "label": "Dutch government — Parliamentary answer on mutual legal assistance",
+        "url": "https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?did=2026D58258&id=2026D58258",
+        "title": "Written answer to Kathmann and El Boujdaini, 2026D58258, answers 2–3 and 7–8",
+        "publisher": "Dutch Ministry of Justice and Security, published by the House of Representatives",
+        "sourceType": "government",
+        "evidenceRole": "explains treaty review and refusal grounds; ministers do not disclose the confidential details of this request",
+        "publishedAt": "2026-11-16",
+        "accessedAt": "2026-12-09"
+      },
+      {
+        "label": "Waag Futurelab — AI ODV’s Dutch challenge and revised hearing date",
+        "url": "https://waag.org/nl/article/ai-odv-dient-klaagschrift-bij-rechtbank-na-inbeslagename-server/",
+        "title": "AI ODV dient klaagschrift in bij rechtbank na inbeslagename server",
+        "publisher": "Waag Futurelab",
+        "sourceType": "reference",
+        "evidenceRole": "reports the association’s application and the revised January 20 hearing date; not a court order or decision on the merits",
+        "publishedAt": "2026-10-27",
+        "accessedAt": "2026-12-09"
       }
     ],
-    "reviewedAt": "2026-12-07",
-    "nextReviewAt": "2027-04-07",
+    "reviewedAt": "2026-12-09",
+    "nextReviewAt": "2027-01-20",
     "reviewer": "OpenAI Codex-assisted editorial review; independent human review pending",
     "dimensions": {
       "event": "not-applicable",

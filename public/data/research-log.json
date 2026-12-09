@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-09",
+    "version": "2.0.21",
+    "type": "case-status-update",
+    "summary": "Recorded the Dutch seizure of an Autistici/Inventati server under a U.S. legal assistance request and the reported January 20 hearing on AI ODV’s challenge. Added Minnesota court orders completing the removal of no-contact conditions and granting relief on a non-party’s due-process motion. Neither update adjudicates the underlying criminal or terrorism allegations. Attribution assessments are unchanged.",
+    "recordsChanged": ["transnational-antifa-network", "direct-action-minnesota-2026"]
+  },
+  {
     "date": "2026-12-08",
     "version": "2.0.20",
     "type": "case-status-update",

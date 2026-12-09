@@ -267,7 +267,7 @@
     "status": "pending",
     "claim": "A Minneapolis direct-action group with Antifa ties ran a coordinated harassment and violence campaign against law enforcement.",
     "evidence": "An October 22 superseding indictment keeps 15 defendants and eight counts. All 15 are charged with conspiracy to impede or injure federal officers; separate counts against particular defendants allege solicitation and threats, stalking, assault, and property destruction. Fourteen defendants previously pleaded not guilty on July 1; Kyle Wagner separately pleaded not guilty after his transfer. The superseding indictment continues to allege that Direct Action Minnesota included members of local Antifa groups.",
-    "attribution": "The superseding indictment alleges a local organization but does not prove its structure or claimed Antifa ties. On October 7, the district court vacated no-contact restrictions for ten defendants. On December 3, Sant’s lawyers filed a federal investigative report and a government-produced recording in support of their surveillance discovery motion. MPR News reported that an undercover Homeland Security agent invoked Alex Pretti’s killing in a voice memo used to gain access to the group’s chats. The defense argues the investigation reached protected First Amendment activity. The filing is not a ruling on that argument or on guilt. A November 24 order set a February 23, 2027 pretrial motions deadline and a March 17 hearing, not a trial date. All defendants are presumed innocent.",
+    "attribution": "The indictment alleges a local organization but does not prove its structure or claimed Antifa ties. The court vacated the no-contact condition for ten defendants on October 7 and for the other five on October 19; those orders did not decide custody or guilt. In a separate November ruling, a magistrate judge found that distributing an ICE memorandum from an unrelated case violated a non-party’s due-process rights. The court ordered prosecutors to notify recipients and replace the original with a redacted copy. That ruling did not decide Sant’s discovery motion or the charges. On December 3, Sant’s lawyers filed a federal report and a government-produced recording to support their argument that surveillance reached protected First Amendment activity. MPR News reported that an undercover agent invoked Alex Pretti’s killing to gain access to the group’s chats. No public ruling on that discovery motion was located. A November 24 order set a February 23, 2027 pretrial motions deadline and a March 17 hearing, not a trial date. All defendants are presumed innocent.",
     "scope": "Named local group; superseding indictment pending; prior not-guilty pleas; no adjudication",
     "sources": [
       {
@@ -305,6 +305,26 @@
         "sourceType": "court-record",
         "evidenceRole": "judicial procedural ruling",
         "accessedAt": "2026-11-17"
+      },
+      {
+        "label": "Federal docket — October 19 no-contact order",
+        "url": "https://transdatainitiative.org/litigation/docket/73489661?page=6",
+        "title": "United States v. Sant et al., No. 0:26-cr-00115, text order at ECF No. 303",
+        "publisher": "U.S. District Court for the District of Minnesota (docket text reproduced by Trans Data Initiative)",
+        "sourceType": "court-record",
+        "evidenceRole": "vacates the no-contact condition for five additional defendants; does not decide custody or the merits",
+        "publishedAt": "2026-10-19",
+        "accessedAt": "2026-12-09"
+      },
+      {
+        "label": "U.S. District Court — Redacted order on a non-party’s motion",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.mnd.234416/gov.uscourts.mnd.234416.319.0.pdf#page=30",
+        "title": "United States v. Sant et al., No. 0:26-cr-00115, ECF No. 319, pp. 30–32",
+        "publisher": "U.S. District Court for the District of Minnesota (redacted CourtListener copy)",
+        "sourceType": "court-record",
+        "evidenceRole": "judicial due-process finding and remedy for a non-party; not a decision on the pending surveillance discovery motion or charges",
+        "publishedAt": "2026-11-13",
+        "accessedAt": "2026-12-09"
       },
       {
         "label": "U.S. District Court — Pretrial scheduling order",
@@ -347,7 +367,7 @@
         "accessedAt": "2026-12-08"
       }
     ],
-    "reviewedAt": "2026-12-08",
+    "reviewedAt": "2026-12-09",
     "nextReviewAt": "2026-12-17",
     "reviewer": "OpenAI Codex-assisted editorial review; independent human review pending",
     "dimensions": {
