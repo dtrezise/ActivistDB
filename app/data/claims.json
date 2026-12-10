@@ -371,9 +371,9 @@
     "confidence": "High",
     "actors": "Far-left and far-right participants in a street confrontation; fourteen people have been placed under formal investigation",
     "ideology": "Several suspects were linked to radical antifascism or the dissolved Jeune Garde; Deranque was a nationalist / far-right activist",
-    "finding": "The core attribution is supported by the investigation. Deranque died from brain injuries after violence involving ultra-left participants; by September 24, fourteen people had been placed under formal investigation, including five newly charged suspects.",
+    "finding": "The core attribution is supported by the investigation: Deranque died from brain injuries after violence involving ultra-left participants. By September 24, fourteen people had been placed under formal investigation. The Lyon prosecutor said the five added that day faced criminal-association allegations, four also for aggravated violence. AFP reported that the inquiry did not suspect those five of delivering the fatal blows.",
     "context": "The speech omits that Deranque was a far-right militant and that the fatal beating followed a clash between antifascists and far-right activists who had organized to support a demonstration by the identitarian group Némésis. Le Monde and Mediapart reviewed the investigative file; Mediapart reported that the Némésis security detail included neo-Nazi militants. That context does not shift responsibility for the fatal blows. France’s Conseil d’État upheld the June 2025 dissolution of Jeune Garde on April 30, 2026, citing prior intimidation and incitement to violence. That administrative ruling was not a terrorism designation and did not decide who was responsible for Deranque’s death.",
-    "legalStatus": "Fourteen people have been placed under formal investigation. On November 12, one defendant charged with murder was released under judicial supervision, and the Lyon prosecutor sought review to restore pretrial detention. Anti-terrorism police questioned Jeune Garde cofounder and LFI lawmaker Raphaël Arnault voluntarily in late October. News reports describe communications between him and antifascist activists; they do not establish that he directed the attack. No formal charge against Arnault in this case was found in publicly available reporting, and his lawyer denies his involvement. All defendants remain presumed innocent.",
+    "legalStatus": "Fourteen people have been placed under formal investigation in the homicide case. On November 12, one defendant charged with murder was released under judicial supervision, and the Lyon prosecutor sought review to restore pretrial detention. Anti-terrorism police questioned Jeune Garde cofounder and LFI lawmaker Raphaël Arnault voluntarily in late October. Reported contacts do not establish that he directed the attack. No formal charge against him was found in publicly available reporting, and his lawyer denies his involvement. On December 9, thirteen defense lawyers criticized the separation of the inquiries into the two groups’ conduct. Lyon’s prosecutor told AFP a separate judicial investigation into violence against antifascist participants would open after a civil-party complaint. No opening order or new charges in that inquiry were verified. All defendants remain presumed innocent.",
     "sources": [
       {
         "label": "AP — Eleven arrested",
@@ -460,9 +460,29 @@
         "evidenceRole": "file-based reporting on the far-right security detail and Arnault’s contacts; not a ruling or evidence of command",
         "publishedAt": "2026-12-08",
         "accessedAt": "2026-12-08"
+      },
+      {
+        "label": "AFP — Lyon prosecutor announces a separate judicial inquiry",
+        "url": "https://www.boursorama.com/actualite-economique/actualites/affaire-deranque-les-avocats-des-mis-en-cause-denoncent-une-enquete-inequitable-car-parcellaire-157e7efe69680379e1eb0dd5a439eac3",
+        "title": "Affaire Deranque : les avocats des mis en cause dénoncent une enquête « inéquitable car parcellaire »",
+        "publisher": "Agence France-Presse (via Boursorama)",
+        "sourceType": "news",
+        "evidenceRole": "quotes the prosecutor on the planned separate inquiry and reports the defense criticism; not an opening order, charge, or finding",
+        "publishedAt": "2026-12-09",
+        "accessedAt": "2026-12-10"
+      },
+      {
+        "label": "Le Progrès / AFP — September allegations by defendant group",
+        "url": "https://www.leprogres.fr/faits-divers-justice/2026/09/24/mort-de-quentin-deranque-a-lyon-huit-nouvelles-interpellations",
+        "title": "Mort de Quentin Deranque à Lyon : cinq nouvelles mises en examen, 14 au total",
+        "publisher": "Le Progrès / Agence France-Presse",
+        "sourceType": "news",
+        "evidenceRole": "quotes the prosecutor on the narrower September allegations; distinguishes them from suspected responsibility for the fatal blows",
+        "publishedAt": "2026-09-24",
+        "accessedAt": "2026-12-10"
       }
     ],
-    "reviewedAt": "2026-12-08",
+    "reviewedAt": "2026-12-10",
     "nextReviewAt": "2026-12-16",
     "reviewer": "OpenAI Codex-assisted editorial review; independent human review pending",
     "dimensions": {

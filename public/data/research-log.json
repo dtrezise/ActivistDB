@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-10",
+    "version": "2.0.22",
+    "type": "case-status-update",
+    "summary": "Recorded the Lyon prosecutor’s announcement of a separate judicial inquiry into violence against antifascist participants, and clarified the narrower allegations against the five people placed under formal investigation in September. The announcement is not an opening order or a finding, and the attribution assessment is unchanged.",
+    "recordsChanged": ["lyon-deranque"]
+  },
+  {
     "date": "2026-12-09",
     "version": "2.0.21",
     "type": "case-status-update",
