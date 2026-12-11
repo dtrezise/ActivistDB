@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-11",
+    "version": "2.0.23",
+    "type": "case-status-update",
+    "summary": "Added New York’s written order denying Luigi Mangione’s motion to dismiss the remaining state murder and weapons charges. Recorded the February 9 trial date and the defense’s stated intent to appeal. The order does not reinstate the state terrorism counts or alter the separate federal guilty plea and sentencing. The attribution assessment is unchanged.",
+    "recordsChanged": ["mangione"]
+  },
+  {
     "date": "2026-12-10",
     "version": "2.0.22",
     "type": "case-status-update",
