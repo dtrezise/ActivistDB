@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-12",
+    "version": "2.0.24",
+    "type": "case-status-update",
+    "summary": "Added the federal prosecutors’ December 11 sentencing letter requesting life imprisonment for Luigi Mangione. The filing compares the conduct to terrorism but does not include a terrorism enhancement in the prosecutors’ advisory-range calculation. No sentence has been imposed, the dismissed state terrorism counts remain dismissed, and the attribution assessment is unchanged.",
+    "recordsChanged": ["mangione"]
+  },
+  {
     "date": "2026-12-11",
     "version": "2.0.23",
     "type": "case-status-update",

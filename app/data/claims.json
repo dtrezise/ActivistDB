@@ -1242,8 +1242,8 @@
     "actors": "Luigi Mangione, who pleaded guilty in federal court to stalking offenses resulting in the death of UnitedHealthcare CEO Brian Thompson",
     "ideology": "Anti-insurance and anti-corporate grievance; broader left-wing classification is contested",
     "finding": "The killing, Mangione’s responsibility under his federal guilty plea, and the apparent anti-insurance motive are established to different degrees. CSIS codes the case as left-wing political violence.",
-    "context": "Mangione pleaded guilty federally to interstate stalking and cyberstalking resulting in death, not to a terrorism offense. The New York court dismissed the two state terrorism-related murder counts in 2025, finding the grand-jury evidence insufficient to show the required intent. The December 2026 ruling did not restore either count. The defense’s December 5 sentencing memo presents chronic pain and frustration with the health insurance system as mitigating circumstances; that is not a judicial finding on motive or ideology. The evidence supports ideologically colored lone-actor violence, not an organized terrorist network.",
-    "legalStatus": "On December 10, New York Supreme Court Justice Gregory Carro denied the defense motion to dismiss the state murder and weapons counts on statutory double-jeopardy and due-process grounds. He ruled that the state murder and federal stalking laws address different harms and that the federal firearms counts were dismissed before trial or plea. He set February 9, 2027, as the state trial date, subject to change; the defense said it would appeal. Mangione has pleaded not guilty and is presumed innocent on the remaining state charges. Separately, federal sentencing on his August 14 guilty plea is scheduled for December 18. The defense requested 25 years, and federal prosecutors have said they will seek life imprisonment. Neither is a sentence.",
+    "context": "Mangione pleaded guilty federally to interstate stalking and cyberstalking resulting in death, not to a terrorism offense. The New York court dismissed two state terrorism-related murder counts in 2025 because the grand-jury evidence did not show the required intent. The December 2026 ruling did not restore those counts. In their federal sentencing letter, prosecutors argued that Mangione used the killing to send a political message. They compared the conduct to terrorism, but did not include a terrorism enhancement in their Guidelines calculation. The defense cited chronic pain and frustration with the health insurance system in mitigation. Neither side’s sentencing argument is a judicial finding on motive or ideology. The evidence supports ideologically colored lone-actor violence, not an organized terrorist network.",
+    "legalStatus": "On December 10, New York Supreme Court Justice Gregory Carro denied the defense motion to dismiss the state murder and weapons counts on statutory double-jeopardy and due-process grounds. He ruled that the state murder and federal stalking laws address different harms and that the federal firearms counts were dismissed before trial or plea. He set February 9, 2027, as the state trial date, subject to change; the defense said it would appeal. Mangione has pleaded not guilty and is presumed innocent on the remaining state charges. Separately, federal sentencing on his August 14 guilty plea is scheduled for December 18. The defense requested 25 years; in a letter filed December 11, federal prosecutors requested life imprisonment, above the advisory range of 292 to 365 months that they endorsed. No federal sentence has been imposed.",
     "sources": [
       {
         "label": "New York Supreme Court — State terrorism counts dismissed",
@@ -1333,6 +1333,16 @@
         "accessedAt": "2026-12-05"
       },
       {
+        "label": "Federal court filing — Prosecution sentencing letter",
+        "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.640793/gov.uscourts.nysd.640793.151.0_1.pdf",
+        "title": "United States v. Mangione, No. 1:25-cr-00176-MMG, ECF No. 151, pp. 1–2, 17–18, 36 n. 7 and 44",
+        "publisher": "U.S. Attorney’s Office for the Southern District of New York (CourtListener RECAP copy)",
+        "sourceType": "court-filing",
+        "evidenceRole": "government’s life-sentence request above its advisory range and comparison to terrorism offenses; not a new charge, formal Guidelines enhancement request, or judicial finding",
+        "publishedAt": "2026-12-11",
+        "accessedAt": "2026-12-12"
+      },
+      {
         "label": "Reuters — Defense sentencing request and schedule",
         "url": "https://www.marketscreener.com/news/mangione-asks-us-judge-for-no-more-than-25-year-sentence-for-ceo-killing-ce7851d2d188f721",
         "title": "Mangione asks US judge for no more than 25-year sentence for CEO killing",
@@ -1343,8 +1353,8 @@
         "accessedAt": "2026-12-05"
       }
     ],
-    "reviewedAt": "2026-12-11",
-    "nextReviewAt": "2026-12-12",
+    "reviewedAt": "2026-12-12",
+    "nextReviewAt": "2026-12-18",
     "reviewer": "OpenAI Codex-assisted editorial review; independent human review pending",
     "dimensions": {
       "event": "confirmed",

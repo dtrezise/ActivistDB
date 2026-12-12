@@ -56,7 +56,7 @@
   {
     "id": "mangione",
     "priority": "high",
-    "nextReviewAt": "2026-12-12",
+    "nextReviewAt": "2026-12-18",
     "query": "\"Luigi Mangione\"",
     "signals": ["sentencing memorandum", "sentence", "state trial", "appeal", "terrorism count", "double jeopardy ruling"],
     "urls": [
